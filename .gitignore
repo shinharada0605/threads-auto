@@ -1,0 +1,18 @@
+# ログ
+logs/*.log
+
+# 状態ファイル（運用データ）
+state/post-history.json
+state/post-queue.json
+state/metrics.json
+state/analysis.json
+state/research-results.json
+
+# 緊急停止ファイル
+KILL_SWITCH
+
+# 認証情報を含む設定（テンプレートは別途用意）
+config/accounts.json
+
+# macOS
+.DS_Store

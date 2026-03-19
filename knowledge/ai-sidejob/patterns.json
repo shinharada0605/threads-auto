@@ -1,0 +1,124 @@
+{
+  "patterns": [
+    {
+      "id": "short_assertion",
+      "name": "短文断言型",
+      "description": "3〜5行の短い投稿。1行目で断言し、残りで補足する",
+      "structure": "断言（1行目）→ 理由or具体例（2〜4行目）→ まとめ（最終行）",
+      "example_length": "100〜200文字",
+      "cta": "none"
+    },
+    {
+      "id": "list_tips",
+      "name": "リスト型Tips",
+      "description": "箇条書きで複数のTipsを並べる",
+      "structure": "フック（1行目）→ リスト（3〜7項目）→ まとめ",
+      "example_length": "200〜400文字",
+      "cta": "none"
+    },
+    {
+      "id": "comment_bait",
+      "name": "コメント誘導型",
+      "description": "本文で問いを投げ、コメント欄で回答する",
+      "structure": "問い（本文）→ 「答えはコメント欄に」→ コメントで回答",
+      "example_length": "50〜150文字（本文）",
+      "cta": "comment"
+    },
+    {
+      "id": "thread_expand",
+      "name": "ツリー展開型",
+      "description": "1投稿目でフックを投げ、返信で深掘りする",
+      "structure": "フック（1投稿目）→ 詳細（2〜5投稿目）",
+      "example_length": "各100〜200文字 × 3〜5本",
+      "cta": "thread"
+    },
+    {
+      "id": "myth_busting",
+      "name": "誤解破壊型",
+      "description": "一般的な常識を否定して正解を提示する",
+      "structure": "〇〇って思ってませんか？→ 実は違います → 正解",
+      "example_length": "150〜300文字",
+      "cta": "none"
+    },
+    {
+      "id": "before_after",
+      "name": "ビフォーアフター型",
+      "description": "〜だった人が、〜になったのストーリー",
+      "structure": "Before → 転機 → After → 教訓",
+      "example_length": "200〜400文字",
+      "cta": "none"
+    },
+    {
+      "id": "behind_scenes",
+      "name": "裏側暴露型",
+      "description": "業界の裏側や知られていない事実を暴露する",
+      "structure": "実は〜 → 具体的事実 → だからこうすべき",
+      "example_length": "150〜300文字",
+      "cta": "none"
+    },
+    {
+      "id": "demand_check",
+      "name": "需要確認型",
+      "description": "〇〇について知りたい人いますか？で反応を測る",
+      "structure": "テーマ提示 → 少しだけ内容を匂わせる → 知りたい人は〇〇して",
+      "example_length": "50〜100文字",
+      "cta": "engagement"
+    },
+    {
+      "id": "one_liner",
+      "name": "一言パンチライン型",
+      "description": "1〜2行で完結する強烈なメッセージ",
+      "structure": "パンチライン1行（+ 補足1行）",
+      "example_length": "20〜80文字",
+      "cta": "none"
+    },
+    {
+      "id": "comparison",
+      "name": "比較型",
+      "description": "2つの選択肢を比較して結論を出す",
+      "structure": "Aの場合 → Bの場合 → 結論",
+      "example_length": "150〜300文字",
+      "cta": "none"
+    },
+    {
+      "id": "question_answer",
+      "name": "Q&A型",
+      "description": "よくある質問に答える形式",
+      "structure": "Q: → A: → 補足",
+      "example_length": "100〜250文字",
+      "cta": "none"
+    },
+    {
+      "id": "ranking",
+      "name": "ランキング型",
+      "description": "トップ3やワースト3を発表する",
+      "structure": "テーマ提示 → 3位 → 2位 → 1位",
+      "example_length": "200〜400文字",
+      "cta": "none"
+    },
+    {
+      "id": "confession",
+      "name": "告白型",
+      "description": "自分の失敗談やリアルな体験を共有する",
+      "structure": "告白 → 経緯 → 学び",
+      "example_length": "200〜400文字",
+      "cta": "none"
+    },
+    {
+      "id": "checklist",
+      "name": "チェックリスト型",
+      "description": "当てはまったら危険等のチェック形式",
+      "structure": "フック → チェック項目（5〜7個）→ 3つ以上なら要注意",
+      "example_length": "200〜400文字",
+      "cta": "engagement"
+    },
+    {
+      "id": "affiliate_value",
+      "name": "有益+PR型",
+      "description": "有益な情報を提供し、コメント欄でPRリンクを配置",
+      "structure": "有益な本文 → コメント欄に詳しくはこちら+リンク",
+      "example_length": "150〜300文字（本文）",
+      "cta": "affiliate"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "hooks": [
+    { "text": "AI副業で稼ぎたいなら、〇〇だけは絶対にやめてください", "type": "warning" },
+    { "text": "ChatGPTで稼いでる人が最初にやっていたのは、〇〇です", "type": "reveal" },
+    { "text": "これ知らないままAI副業やってる人、月5万円損してます", "type": "loss_aversion" },
+    { "text": "AI副業歴1年の僕が断言します。一番やってはいけないこと", "type": "authority" },
+    { "text": "AI副業の発信者が絶対に教えてくれないこと、全部言います", "type": "insider" },
+    { "text": "「ChatGPTにお願いするだけ」←これで稼げた人、ほぼいません", "type": "myth_bust" },
+    { "text": "AI副業で疲れたら、この1つだけやってください", "type": "actionable" },
+    { "text": "「AIを使えば楽に稼げる」と思ってる人が見落としていること", "type": "counter_intuitive" },
+    { "text": "ChatGPTを使って月10万稼ぐ人と、0円の人の決定的な違い", "type": "curiosity_gap" },
+    { "text": "AI副業を始めて3ヶ月。正直に言います", "type": "confession" },
+    { "text": "Claude Code使ってみたら、副業の概念が変わりました", "type": "experience" },
+    { "text": "AIライティングで月5万稼ぐ人がやっている「たった1つのこと」", "type": "actionable" },
+    { "text": "プロンプトを変えただけで、AIの出力が劇的に変わった話", "type": "reveal" },
+    { "text": "AI副業で最初の1万円を稼ぐまでにやったこと、全部公開します", "type": "insider" },
+    { "text": "ChatGPTの有料プランに課金する前に、これだけは試してほしい", "type": "warning" },
+    { "text": "AIで副業してるって言ったら、会社の同僚に笑われました", "type": "confession" },
+    { "text": "SNS運用をAIに任せたら、投稿を考える時間がゼロになった", "type": "experience" },
+    { "text": "AI副業で稼げない人の共通点、3つあります", "type": "list_hook" },
+    { "text": "GAS × ChatGPT API で、毎日の作業を完全自動化した方法", "type": "reveal" },
+    { "text": "noteで有料記事を売りたいなら、AIをこう使ってください", "type": "actionable" }
+  ],
+  "hook_types": [
+    "warning（警告型）",
+    "reveal（暴露型）",
+    "loss_aversion（損失回避型）",
+    "authority（権威型）",
+    "insider（内部告発型）",
+    "myth_bust（常識破壊型）",
+    "actionable（即実践型）",
+    "counter_intuitive（逆説型）",
+    "curiosity_gap（好奇心ギャップ型）",
+    "confession（告白型）",
+    "experience（体験型）",
+    "list_hook（リスト型）"
+  ]
+}

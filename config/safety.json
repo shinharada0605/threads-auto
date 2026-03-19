@@ -1,0 +1,9 @@
+{
+  "max_posts_per_day": 15,
+  "min_interval_minutes": 60,
+  "quality_threshold": 7.0,
+  "similarity_threshold": 0.85,
+  "max_consecutive_errors": 3,
+  "max_same_theme_consecutive": 3,
+  "history_check_count": 100
+}

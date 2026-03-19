@@ -1,0 +1,16 @@
+{
+  "accounts": [
+    {
+      "id": "ai_sidejob",
+      "name": "あなたのアカウント名",
+      "threads_user_id": "YOUR_THREADS_USER_ID",
+      "access_token": "YOUR_ACCESS_TOKEN",
+      "client_secret": "YOUR_CLIENT_SECRET",
+      "youtube_api_key": "YOUR_YOUTUBE_API_KEY",
+      "knowledge_dir": "knowledge/ai-sidejob",
+      "posts_per_day": 10,
+      "time_slots": ["08:00", "09:30", "11:00", "12:30", "14:00", "16:00", "18:00", "20:00", "22:00", "00:30"],
+      "enabled": true
+    }
+  ]
+}
